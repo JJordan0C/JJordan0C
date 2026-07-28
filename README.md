@@ -80,14 +80,14 @@ has evolved—not because foreseeable cases were ignored the first time.
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://skillicons.dev/icons?i=ts,js,go,rust,cs,php,python&theme=dark"
+    srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Crust%2Ccs%2Cphp%2Cpython&theme=dark"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://skillicons.dev/icons?i=ts,js,go,rust,cs,php,python&theme=light"
+    srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Crust%2Ccs%2Cphp%2Cpython&theme=light"
   />
   <img
-    src="https://skillicons.dev/icons?i=ts,js,go,rust,cs,php,python&theme=light"
+    src="https://skillicons.dev/icons?i=ts%2Cjs%2Cgo%2Crust%2Ccs%2Cphp%2Cpython&theme=light"
     alt="TypeScript, JavaScript, Go, Rust, C#, PHP, and Python"
   />
 </picture>
@@ -97,14 +97,14 @@ has evolved—not because foreseeable cases were ignored the first time.
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://skillicons.dev/icons?i=vue,react,angular,nextjs,nestjs,laravel,django,fastapi&theme=dark"
+    srcset="https://skillicons.dev/icons?i=vue%2Creact%2Cangular%2Cnextjs%2Cnestjs%2Claravel%2Cdjango%2Cfastapi&theme=dark"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://skillicons.dev/icons?i=vue,react,angular,nextjs,nestjs,laravel,django,fastapi&theme=light"
+    srcset="https://skillicons.dev/icons?i=vue%2Creact%2Cangular%2Cnextjs%2Cnestjs%2Claravel%2Cdjango%2Cfastapi&theme=light"
   />
   <img
-    src="https://skillicons.dev/icons?i=vue,react,angular,nextjs,nestjs,laravel,django,fastapi&theme=light"
+    src="https://skillicons.dev/icons?i=vue%2Creact%2Cangular%2Cnextjs%2Cnestjs%2Claravel%2Cdjango%2Cfastapi&theme=light"
     alt="Vue, React, Angular, Next.js, NestJS, Laravel, Django, and FastAPI"
   />
 </picture>
@@ -128,14 +128,14 @@ queries, and storage footprint are part of the application architecture.
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://skillicons.dev/icons?i=docker,kubernetes,linux,bash,powershell,git,github&theme=dark"
+    srcset="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Clinux%2Cbash%2Cpowershell%2Cgit%2Cgithub&theme=dark"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://skillicons.dev/icons?i=docker,kubernetes,linux,bash,powershell,git,github&theme=light"
+    srcset="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Clinux%2Cbash%2Cpowershell%2Cgit%2Cgithub&theme=light"
   />
   <img
-    src="https://skillicons.dev/icons?i=docker,kubernetes,linux,bash,powershell,git,github&theme=light"
+    src="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Clinux%2Cbash%2Cpowershell%2Cgit%2Cgithub&theme=light"
     alt="Docker, Kubernetes, Linux, Bash, PowerShell, Git, and GitHub"
   />
 </picture>
