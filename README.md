@@ -71,7 +71,7 @@ That means:
 - Verifying assumptions instead of relying on “it should work”
 
 Software will always evolve. My goal is for code to change because the product
-has evolved—not because foreseeable cases were ignored the first time.
+has evolved, not because foreseeable cases were ignored the first time.
 
 ## The ecosystem I work across
 
@@ -117,7 +117,7 @@ has evolved—not because foreseeable cases were ignored the first time.
 
 I work with both relational and non-relational databases. I choose the data
 model from access patterns, consistency requirements, query behavior, scale,
-and operational cost—not from habit. Schema design, indexing, efficient
+and operational cost, not from habit. Schema design, indexing, efficient
 queries, and storage footprint are part of the application architecture.
 
 <img src="https://img.shields.io/badge/Relational-SQL-336791?style=flat-square" alt="Relational and SQL databases" />
@@ -146,10 +146,10 @@ I care deeply about building applications, services, and web platforms that
 produce strong results with the smallest sensible resource footprint.
 Performance is not a final polish step: it is an architectural concern.
 
-I optimize across the whole path—from algorithms and allocations to database
-queries, network calls, container images, and runtime configuration—with the
-goal of reducing CPU and memory consumption without sacrificing correctness,
-resilience, or maintainability.
+I optimize across the whole path: algorithms, allocations, database queries,
+network calls, container images, and runtime configuration. The goal is to
+reduce CPU and memory consumption without sacrificing correctness, resilience,
+or maintainability.
 
 - Profile and benchmark before optimizing, then measure the result
 - Avoid unnecessary work, allocations, data transfers, and dependencies
@@ -164,7 +164,7 @@ better.
 
 AI is part of my daily workflow. I use it to accelerate research, analysis,
 debugging, testing, documentation, automation, and repetitive engineering
-tasks—while keeping architecture, verification, and responsibility firmly
+tasks, while keeping architecture, verification, and responsibility firmly
 human-owned.
 
 I'm a strong supporter of [OpenAI](https://openai.com/) and the work they are
